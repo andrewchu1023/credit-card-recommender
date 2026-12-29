@@ -1,6 +1,6 @@
 # Card Picker
 
-Answer 6 quick questions and get your top 3 credit cards from a list of 80 real US cards.
+Answer 6 quick questions and get your top credit cards from a list of 80 real US cards.
 
 Built with Next.js, TypeScript and the Claude API.
 
